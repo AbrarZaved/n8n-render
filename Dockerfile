@@ -2,6 +2,6 @@ FROM n8nio/n8n:latest
 
 USER root
 
-EXPOSE 10000
+EXPOSE 5678
 
 USER node
